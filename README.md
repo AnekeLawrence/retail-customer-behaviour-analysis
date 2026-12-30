@@ -204,12 +204,10 @@ It highlights how Python, SQL and Power BI can be combined to transform transact
 
 ## About the Author
 
+**Aneke Lawrence Eze | Data Analyst | Python, SQL, Excel & Power BI**
+
+Focused on transforming raw data into actionable business insights through data analysis, visualisation, business intelligence and data-driven decision-making.
 Aneke Lawrence Eze
-
-MBA in Global Hospitality Management | B.Sc. in Biochemistry
-
-Aspiring Data Analyst with a background in business operations and hospitality management, focused on transforming data into actionable business insights.
-
 
 ## 15. Dataset Source and Attribution
 
