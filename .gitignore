@@ -1,0 +1,23 @@
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Datasets
+data/*.xlsx
+data/processed/*.csv
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.log
